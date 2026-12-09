@@ -1,0 +1,36 @@
+﻿name: Vector2 SAR CI - Lint, Hygiene & Validation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Enforce Black Formatting
+        run: black --check .
+
+      - name: Run Python Bytecode Compilation Check
+        run: python -m compileall -q .
+
+      - name: Run Secret Baseline Audit
+        run: detect-secrets scan --baseline .secrets.baseline
+
+      - name: Run Pytest Verification Suite
+        run: python -m pytest -v

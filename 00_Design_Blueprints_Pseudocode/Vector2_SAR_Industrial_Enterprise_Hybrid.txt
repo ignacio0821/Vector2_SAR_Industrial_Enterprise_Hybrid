@@ -1,0 +1,58 @@
+CLASS AzimuthSliderDescriptor
+    CONSTRUCTOR()
+        SET self._offset = 0.0
+    END CONSTRUCTOR
+
+    METHOD __get__(instance, owner)
+        RETURN self._offset
+    END METHOD
+
+    METHOD __set__(instance, value)
+        IF value < -15.0 OR value > 15.0 THEN
+            RAISE CompassCalDriftError WITH "Uncalibrated azimuth drift threshold breached"
+        END IF
+        SET self._offset = FLOAT_CAST(value)
+    END METHOD
+END CLASS
+
+CLASS CivilianSAR EXTENDS SARDroneBase
+    SET azimuth_offset = NEW AzimuthSliderDescriptor()
+
+    CONSTRUCTOR(*args, **kwargs)
+        CALL SUPER.CONSTRUCTOR(*args, **kwargs)
+        SET self.mailbox_triggered = FALSE
+        SET self.telemetry_cache = NEW DICTIONARY
+    END CONSTRUCTOR
+
+    ASYNC METHOD fetch_edge_gateway_coordinates(device_profile: DICTIONARY)
+        TRY
+            SET loop = GET_RUNNING_ASYNC_LOOP()
+            SET connection = AWAIT loop.RUN_IN_EXECUTOR(NONE, CONNECT_HANDLER_LAMBDA(device_profile))
+            SET output = AWAIT loop.RUN_IN_EXECUTOR(NONE, connection.SEND_COMMAND_LAMBDA("show gps tracking spatial"))
+            SET self.telemetry_cache = self._parse_yaml_telemetry(output)
+        CATCH Exception AS net_err
+            IF "fallback" IN self.telemetry_cache THEN
+                RETURN self.telemetry_cache["fallback"]
+            END IF
+            RAISE OffboardTimeoutError WITH "Companion computer loses connection link" FROM net_err
+        END TRY
+    END METHOD
+
+    METHOD serialize_cursor_on_target(target_lat: FLOAT, target_lon: FLOAT) -> BYTES
+        IF self.mailbox_triggered IS FALSE THEN
+            RETURN EMPTY_BYTES
+        END IF
+
+        SET root = NEW XML_ELEMENT("event")
+        CALL root.SET_ATTRIBUTE("version", "2.0")
+        CALL root.SET_ATTRIBUTE("uid", "SAR_DRONE_TARGET")
+        CALL root.SET_ATTRIBUTE("type", "a-f-G")
+
+        SET point = NEW XML_SUB_ELEMENT(root, "point")
+        CALL point.SET_ATTRIBUTE("lat", STRING_CAST(target_lat))
+        CALL point.SET_ATTRIBUTE("lon", STRING_CAST(target_lon))
+        CALL point.SET_ATTRIBUTE("hae", "0.0")
+
+        RETURN CONVERT_XML_TO_BYTES(root, encoding="utf-8")
+    END METHOD
+END CLASS

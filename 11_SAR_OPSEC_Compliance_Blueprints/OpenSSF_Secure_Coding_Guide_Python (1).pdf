@@ -1,0 +1,967 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/)
+>> /Border [ 0 0 0 ] /Rect [ 106.017 690.2 309.102 701 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/ossf/wg-best-practices-os-developers/tree/main/docs/Secure-Coding-Guide-for-Python)
+>> /Border [ 0 0 0 ] /Rect [ 127.005 677.2 276.045 688 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0040/)
+>> /Border [ 0 0 0 ] /Rect [ 42 572.8 88.2995 583 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/501.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 573.4375 498.839 585.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0041/)
+>> /Border [ 0 0 0 ] /Rect [ 42 538.8 88.2995 549 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/798.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 539.4375 498.839 551.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/)
+>> /Border [ 0 0 0 ] /Rect [ 42 516.8 88.2995 527 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/783.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 517.4375 498.839 529.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0055/)
+>> /Border [ 0 0 0 ] /Rect [ 42 494.8 88.2995 505 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/472.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 495.4375 498.839 507.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/)
+>> /Border [ 0 0 0 ] /Rect [ 42 413.8 88.2995 424 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/175.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 414.4375 498.839 426.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/)
+>> /Border [ 0 0 0 ] /Rect [ 42 391.8 88.2995 402 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/180.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 392.4375 498.839 404.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/)
+>> /Border [ 0 0 0 ] /Rect [ 42 357.8 88.2995 368 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/176.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 358.4375 498.839 370.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0001/)
+>> /Border [ 0 0 0 ] /Rect [ 42 276.8 88.2995 287 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/1339.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 277.4375 503.565 289.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0002/)
+>> /Border [ 0 0 0 ] /Rect [ 42 254.8 88.2995 265 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/191.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 254.8 498.839 265 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/190.html)
+>> /Border [ 0 0 0 ] /Rect [ 503.565 254.8 540.404 265 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/)
+>> /Border [ 0 0 0 ] /Rect [ 42 232.8 88.2995 243 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/1335.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 233.4375 503.565 245.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/)
+>> /Border [ 0 0 0 ] /Rect [ 42 210.8 88.2995 221 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/197.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 211.4375 498.839 223.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/)
+>> /Border [ 0 0 0 ] /Rect [ 42 188.8 88.2995 199 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/197.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 189.4375 498.839 201.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0006/)
+>> /Border [ 0 0 0 ] /Rect [ 42 166.8 88.2995 177 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/681.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 167.4375 498.839 179.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0007/)
+>> /Border [ 0 0 0 ] /Rect [ 42 144.8 88.2995 155 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/681.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 145.4375 498.839 157.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+36 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 
+  15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 
+  25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 
+  35 0 R ] /Contents 116 0 R /MediaBox [ 0 0 612 792 ] /Parent 115 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+37 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0047/)
+>> /Border [ 0 0 0 ] /Rect [ 42 693.8 88.2995 704 ] /Subtype /Link /Type /Annot
+>>
+endobj
+38 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/184.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 694.4375 498.839 706.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0008/)
+>> /Border [ 0 0 0 ] /Rect [ 42 671.8 88.2995 682 ] /Subtype /Link /Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/134.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 672.4375 498.839 684.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0009/)
+>> /Border [ 0 0 0 ] /Rect [ 42 637.8 88.2995 648 ] /Subtype /Link /Type /Annot
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/78.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 638.4375 494.113 650.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0010/)
+>> /Border [ 0 0 0 ] /Rect [ 42 603.8 88.2995 614 ] /Subtype /Link /Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/89.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 604.4375 494.113 616.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0011/)
+>> /Border [ 0 0 0 ] /Rect [ 42 569.8 88.2995 580 ] /Subtype /Link /Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/843.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 570.4375 498.839 582.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/)
+>> /Border [ 0 0 0 ] /Rect [ 42 535.8 88.2995 546 ] /Subtype /Link /Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/409.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 536.4375 498.839 548.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/)
+>> /Border [ 0 0 0 ] /Rect [ 42 501.8 88.2995 512 ] /Subtype /Link /Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/426.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 502.4375 498.839 514.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+51 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/)
+>> /Border [ 0 0 0 ] /Rect [ 42 467.8 88.2995 478 ] /Subtype /Link /Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/502.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 468.4375 498.839 480.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0014/)
+>> /Border [ 0 0 0 ] /Rect [ 42 374.8 88.2995 385 ] /Subtype /Link /Type /Annot
+>>
+endobj
+54 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/397.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 375.4375 498.839 387.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+55 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0015/)
+>> /Border [ 0 0 0 ] /Rect [ 42 352.8 88.2995 363 ] /Subtype /Link /Type /Annot
+>>
+endobj
+56 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/755.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 353.4375 498.839 365.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+57 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/)
+>> /Border [ 0 0 0 ] /Rect [ 42 318.8 88.2995 329 ] /Subtype /Link /Type /Annot
+>>
+endobj
+58 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/396.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 319.4375 498.839 331.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+59 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/)
+>> /Border [ 0 0 0 ] /Rect [ 42 296.8 88.2995 307 ] /Subtype /Link /Type /Annot
+>>
+endobj
+60 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/754.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 297.4375 498.839 309.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+61 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/)
+>> /Border [ 0 0 0 ] /Rect [ 42 274.8 88.2995 285 ] /Subtype /Link /Type /Annot
+>>
+endobj
+62 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/584.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 275.4375 498.839 287.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+63 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/)
+>> /Border [ 0 0 0 ] /Rect [ 42 252.8 88.2995 263 ] /Subtype /Link /Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/460.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 253.4375 498.839 265.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/)
+>> /Border [ 0 0 0 ] /Rect [ 42 171.8 88.2995 182 ] /Subtype /Link /Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/532.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 172.4375 498.839 184.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/06_logging/pyscg-0020/)
+>> /Border [ 0 0 0 ] /Rect [ 42 137.8 88.2995 148 ] /Subtype /Link /Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/778.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 138.4375 498.839 150.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/06_logging/pyscg-0021/)
+>> /Border [ 0 0 0 ] /Rect [ 42 115.8 88.2995 126 ] /Subtype /Link /Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/489.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 116.4375 498.839 128.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/06_logging/pyscg-0022/)
+>> /Border [ 0 0 0 ] /Rect [ 42 81.8 88.2995 92 ] /Subtype /Link /Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/117.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 82.4375 498.839 94.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/)
+>> /Border [ 0 0 0 ] /Rect [ 42 59.8 88.2995 70 ] /Subtype /Link /Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/209.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 60.4375 498.839 72.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/Annots [ 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 
+  47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 
+  57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 
+  67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R ] /Contents 117 0 R /MediaBox [ 0 0 612 792 ] /Parent 115 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0024/)
+>> /Border [ 0 0 0 ] /Rect [ 42 693.8 88.2995 704 ] /Subtype /Link /Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/400.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 694.4375 498.839 706.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0025/)
+>> /Border [ 0 0 0 ] /Rect [ 42 671.8 88.2995 682 ] /Subtype /Link /Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/410.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 672.4375 498.839 684.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/)
+>> /Border [ 0 0 0 ] /Rect [ 42 649.8 88.2995 660 ] /Subtype /Link /Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/833.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 650.4375 498.839 662.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/)
+>> /Border [ 0 0 0 ] /Rect [ 42 627.8 88.2995 638 ] /Subtype /Link /Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/362.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 628.4375 498.839 640.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+84 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/)
+>> /Border [ 0 0 0 ] /Rect [ 42 605.8 88.2995 616 ] /Subtype /Link /Type /Annot
+>>
+endobj
+85 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/665.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 606.4375 498.839 618.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+86 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0030/)
+>> /Border [ 0 0 0 ] /Rect [ 42 583.8 88.2995 594 ] /Subtype /Link /Type /Annot
+>>
+endobj
+87 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/392.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 584.4375 498.839 596.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+88 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/)
+>> /Border [ 0 0 0 ] /Rect [ 42 502.8 88.2995 513 ] /Subtype /Link /Type /Annot
+>>
+endobj
+89 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/1095.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 503.4375 503.565 515.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+90 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0032/)
+>> /Border [ 0 0 0 ] /Rect [ 42 480.8 88.2995 491 ] /Subtype /Link /Type /Annot
+>>
+endobj
+91 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/1109.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 481.4375 503.565 493.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+92 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/)
+>> /Border [ 0 0 0 ] /Rect [ 42 446.8 88.2995 457 ] /Subtype /Link /Type /Annot
+>>
+endobj
+93 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/595.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 447.4375 498.839 459.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+94 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0034/)
+>> /Border [ 0 0 0 ] /Rect [ 42 412.8 88.2995 423 ] /Subtype /Link /Type /Annot
+>>
+endobj
+95 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/476.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 413.4375 498.839 425.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+96 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/)
+>> /Border [ 0 0 0 ] /Rect [ 42 390.8 88.2995 401 ] /Subtype /Link /Type /Annot
+>>
+endobj
+97 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/459.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 391.4375 498.839 403.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+98 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0036/)
+>> /Border [ 0 0 0 ] /Rect [ 42 368.8 88.2995 379 ] /Subtype /Link /Type /Annot
+>>
+endobj
+99 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/252.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 369.4375 498.839 381.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+100 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0037/)
+>> /Border [ 0 0 0 ] /Rect [ 42 346.8 88.2995 357 ] /Subtype /Link /Type /Annot
+>>
+endobj
+101 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/617.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 347.4375 498.839 359.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+102 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0051/)
+>> /Border [ 0 0 0 ] /Rect [ 42 324.8 88.2995 335 ] /Subtype /Link /Type /Annot
+>>
+endobj
+103 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/404.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 325.4375 498.839 337.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+104 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://best.openssf.org/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/)
+>> /Border [ 0 0 0 ] /Rect [ 42 243.8 88.2995 254 ] /Subtype /Link /Type /Annot
+>>
+endobj
+105 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/330.html)
+>> /Border [ 0 0 0 ] /Rect [ 462 244.4375 498.839 256.4375 ] /Subtype /Link /Type /Annot
+>>
+endobj
+106 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://docs.python.org/3.9/py-modindex.html)
+>> /Border [ 0 0 0 ] /Rect [ 296.9635 172.8 466.5725 183 ] /Subtype /Link /Type /Annot
+>>
+endobj
+107 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/data/definitions/1000.html)
+>> /Border [ 0 0 0 ] /Rect [ 380.0765 152.8 555.8225 163 ] /Subtype /Link /Type /Annot
+>>
+endobj
+108 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://owasp.org/www-project-developer-guide/release/)
+>> /Border [ 0 0 0 ] /Rect [ 329.544 132.8 539.7575 143 ] /Subtype /Link /Type /Annot
+>>
+endobj
+109 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://owasp.org/www-project-top-ten/)
+>> /Border [ 0 0 0 ] /Rect [ 341.3675 112.8 486.862 123 ] /Subtype /Link /Type /Annot
+>>
+endobj
+110 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/documents/glossary/#Pillar%20Weakness)
+>> /Border [ 0 0 0 ] /Rect [ 292.688 92.8 529.821 103 ] /Subtype /Link /Type /Annot
+>>
+endobj
+111 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://cwe.mitre.org/top25/index.html)
+>> /Border [ 0 0 0 ] /Rect [ 280.414 72.8 421.667 83 ] /Subtype /Link /Type /Annot
+>>
+endobj
+112 0 obj
+<<
+/Annots [ 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 
+  86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 
+  96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 
+  106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R ] /Contents 118 0 R /MediaBox [ 0 0 612 792 ] /Parent 115 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+113 0 obj
+<<
+/PageMode /UseNone /Pages 115 0 R /Type /Catalog
+>>
+endobj
+114 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261009083349+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261009083349+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (OpenSSF Secure Coding Guide for Python) /Trapped /False
+>>
+endobj
+115 0 obj
+<<
+/Count 3 /Kids [ 36 0 R 75 0 R 112 0 R ] /Type /Pages
+>>
+endobj
+116 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2161
+>>
+stream
+Gb!Sm>?BQ=&:WeDbTklk(eaFb[fE+5QN^"0Ek8/%`_h?"Nh)FUB_L'H8@!;ffSNPE3Sih^3+H_\RSPa9Ak^"Y%oIho$,FX_Nm7qB$A/p%bHPAn$,+0k56n!/d\>Yt%j+9/5tp9"":RnYle#T!a)XlZ`:s<IObI]&1-rSfLaVjn.^^=(:O1CWT0o6+1Vr$,*Ce-f50T`ELJ]PZAtD5_a_rm.%YJuRLemeK2h[:0&F)n]ciE_L%*N`UMcCY3^fTi3b)U?@;%htfO@P?OmcTZrE%$]-iE6XL+pdcgj;HaLibrD)87tlB;j`I7;&ZNqPs<;5QqY$2+996aF='=,+3a</E"8:BCT,g!e?.!#I(cu]"YdIgD7F\d>).[S[p0)hm<Igul;;0:eYA<uUF;(Q(iE66#P#'f;F7HS*eO6*&0+/FF;p784rB<'Vc7Vr%PUfQ7[B$m</ckp>TF8T8&<_A\2r=G7tnfPMr]1#Q61R3nrL,(\E20rMt0ikRi@`h@7O,RN\n+!/Wo=o=_GetH&SVYC_rkR@E$eW4H$L!%O)&H(jBSTo-?iU-?9K!$pJ!I*l)(Up9o<*p^5X9d(T8_Ip?6L)0-O7i'2h81ra/1`&a'6LO9A+FB^k/>FQ.9+`=bG6"":BYMTUZD1q(Mg]KtR<k5(W#'F`DC@@Vp/s9J8BTG!JdLPDij`t'C9]X*UJ8L_$_/ETXkhUgK(B]'2A3Q:9ddr@tVPseSWu-?n#X?:Fa!oNch:,TYZffrITlg79WE,t2V,Eqbgd>Eo4pQ#Zg&h_BCEB@LLNRV\b/#Pki[Ec)"Lk_)=*g6[qb;#SdKuqom<SQ)QdooJrRCjm0t?Vel!:JjZND9'OK"UUX&MO2<96]fW&Bm<o.1l*9[ba5=^Wta3lN,Wk6r$.829He\B**#KpE(QJXBmFr[U]f[;2T$h=;\fS7d7m`7E+90i>.H&5hXfPHk\kCu9[@m9=W-V;Hc5L3[$-E9J4K][=@UpQ*-I%74fLo,<?EX0h8sf<NTcaY:dp*BHCg-#!QpmmkY,VT%b+aU"&,1nG!_B93NJ<=h9rLU(1%Y#&/FlPl[</M>57>/8,M]c(-PHcrqGL:ALs->>g90UMD;@?DfEJ+=aY_YVJWgAh#B/8&]"'T^dp@^h;QD)]AnN+8s1j:C'CjZ\Wd4r98b5T`dm>!VG`_S^7'%a1[fk5$+uIm5VLW?5mehaCdYiO:+k'"ImZJ9me&e7><!IsDbr?V/L/B!+^+T@%jiNg.baOIFA?86E5101m+F&hV"Z;MGlRbO@jAW2Jg@hog9rWho9uP^[r#'.qPc^_8<SC5"$5bQ,4hd>9h!GZgSnOY8JZm)0]g^DU=!]fLUT43tFt(2Z:R#Kq2a[HQNiqAZZT4gaZE"s).c8]@-0`Vu*Wd:a#VBc+c.$,na@$94+0[D$f&'#=GZU9d!6G0bu_[;3!SXg:$g)&B,9OsX&)l.e]_S`Oh-OdC.aK!HO4]4B\HDqN4UBnp0^m&]\sZK1,]iN;Wj>#!*aP,qCW7m-APWJ8rbC@i-,/Q@rsM_`fl.F3YH+3d&\Iu7jrM5Cf,]\#\/(6>P;N0SC-g1_F2PVTir(q-aqR91kBjV!8d"-m70gH[&%Bh5?VW!%aRg#Tm6b#PYN_KP9(+Vr>69m1B'Lp6&q@%0>hf'2dtZ^!--??Eg1[(Y[?]ct'3[f=M+Y!"+Fdd>aUr@S5.YdS=eZXJn_p7k%pb:qp"$<7NVATdBEj_jd(2>G<nD5:[]r&Qr2gP;QWYW),](5O-(7mHdQEu,;WLGH\3G8s"BQGYT2jJ+\_WX"?mfkJ!\cc@_&;ZQW(gC'=bpY0'9BN91+aD\]<Cc8@HA>?[cUASH:Est/;/"B$';j?gH-&,9!hk'Jn>Cl.Mff$hmXK+25[];Tu@AP-0\O^a)7RSlXFG`Y1L-KHE`]e8>rP<GWXnqt\a^1ZrD`0-^apS%^+]'1(q'Mt$XRP_rW6)KfaY2AfYD9"J2SSGBOh_Un:8];,MC?PW8N3%A\sZp`<6NO9iGQBie\1foSOL'5U![^W\;W+_"`^C>3Q#6n"L0GiF0Xgir@_ArDoSY?CEN!]Xa%M4g=fmrZe!i;)(EbI6>A/Xp9H_1Ul6q&A>+Q*BCa3fh=K?L26a<+mF=HFh,)E2<kK?$KDtq`IX*j~>endstream
+endobj
+117 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2061
+>>
+stream
+Gb!SnhfI7+&:X(TYqJ&b@kL66-!B@>g6CntJO2]lKpPK5[K4Fj3DQ:Gos_5:a%^'s$A+\XaV:5P[JKE-=8VBR!l5s1rgh=8?B*q>)$S/jHioT<*6&dK*$>-#6oT%)##WJ3AX!?t.`ik?3"#nJ+cnFPZ%VK;#Sk`j2enbU?<6<U7dDefn5caaCm*#V:\*0_r>inM@Jn@ApE"h=5!oXHa.7XUpbGb^"=Gm2'J^+Vc]3U%di_[:N1%4+Cg&cZACH'G)W:8X=$7$nq&&;M:EN?tEJ$dXBLLYJ;4P9n+(9'`jR.C:W=*nT:C7A"5`;1!$3]%GI3ESV70uhnn^/[keL$([%CFaiYLg*rS]jt@cf)c&dB-W'WP^d,bSG8!TB:*52-dPhkNjnqDpHBFL2c_XYZ3LEj^G._Oh*4X7U`ij7]eFt)ee-dE4gR#9lC8in>PQri)-t@,`a>VN!aB^=+bd#[!D`p<uPBlal4gUbZ=NHhVIK+:3HD0rnkHRe`bc"fK6@Xi6"&$Ipst7"0h0mT3l="$3;#@`GM9@J+*gQ;/W%3B):BNbHjVqTB%]KZWVS^kNQVB[5u2,'GA$/6:L3<>n%$t0K*;NNM8X$I7d;<7\fi7TJ*;g*63Uc%u-FGd0h'B#Wm",f%(@lTaaMl,2YB"LZ/#G"=K-'I$.h1"Hc0j1PgFo6Ugd!&Ch8H6s;mX(Y/tMOg8CDHojkk%`<8Xrh;&jSGEDM`WILnl!o6#i1V/QiR<phfS1E+I:GbX_f#CVe7aEtc$InH*f3!`*Z_Iecu;3qdB;Rc4*n7qe9+%&Z<&;"i>XrBL>MD=&qF[+0=0p!ls?l'1qD#UK,),A0d>jjHEiE4gh%7V/U0*[^KIg?_BX/mfIThn%U`u6#2MgGf16NDH@jecjWqUI8!9S/R"Ym+%@CtI7bUX"7]a*+T+MG\[!>@&!=Lst[o9ugfrUZj)sBBh.T?ikqTSoZ4Z_n<>aY6SYOIiA_\BB-2?/A[T8s%boF'a/"IV-f/#TlunDX$PlM4Ur+6E`Z2KoId$7XZLa<O:JSau$oQ6nVsOihNVPEXWinZJ2;Qo7jTX/%*":eJu</Ic8;`Of;G==(qu8h-mejL27rl7/l]@]GrL\Sc&q=Xc5[9)AMnLqq2AC0+"JSS:`c8`1aJeP!6ji=<cs"F6:be\nuaQ"m$k\>>WBkI+>'AWE`0V/5Fmgj.VIbs&XPD"U_^`"9%kG<[T4F@ZWHM4m;dpIPcjk5-R"gc[AK>3bA=Ai=L.M$^$GB6cZ4T:Zj5FQL?VLN.ZZL)>/rLP6ZkIi8Qg@@1VabcmN$R6eb$7dN,VAfR./a;-BXRfP7,R?$<qpl("R+Y;hGhBQLo8jsQ>amCA*>?b9^8I-J0`F/#Gi2=-bQJ:Y`@qO\=du&NB]jY`8HF`c,JRc:a$7"AB"3oTn*95m)S5/V]][@=(A"28iSXt;8`<HMdmRUds#H().bJeG%a`-^5`'"oCg.0%uAgs7pdRfTa^oM!#rR+Q?pgrWNfAfD(M\Nl9,N5)]8QUWqSg8WFY*X[$_%n,bI.;/0]V\oo^)TFgnn7a5L-FR%(\uh"dj0FfQA.#.UqB"W=A@5rQDCL;Uo>q;P82-%>DcL_ChTmbf(thGDEFR>RB*-1aIM4b:WXToL%[gp,[;m<D`\e@O7[Y$Per^$4XlH\eDb[:-0W\l=_mP'#[,cG#<tQ&_OjQM%d:]^U)fo@(IdqeXeUp<7J++3qV%`JdhQm(4<od"jUBb\QpM$P,JHg0iID<07%Z57-T1C_\dR8n.MA!7$6sVn0V6UWM4U3MI%K1/'n6>IYc(fLGr1/LqIO#B.%dobaBJA(^'Pa"X;t?]FfOnQZ<6B#`f!9k.]k59dq&YsGhr%=C1hCd`1TV\S8ua3*gS/55h\q,H7a&;$c;nRKO`A4IoE<)A"%&r<N`MuT8AN$dprAIGm*ul?caN4S_n+DimIG48o)+EkK@uXq4b%Jf00cq`p%:s9brJ.r;S/LgKW'JTGXE#(nq8S&:5iqUF!#M3AbPK$rXi5[Q:1@@RTKOk_.S]-U]JUi1a`qE:bdj1;i2~>endstream
+endobj
+118 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2144
+>>
+stream
+Gb!l!gMYb*&:Ml+%'WhV>LYE"h=HrBBoth;Y3dPHD''IM[aiH^8kI-N^OCs$,s/(X>:sEY>o9PoOZ5_R+m3lF$3Yjcpieh*\/7O+2$M-11]_?)#)qEUjlke&$!k8Z0X,[%?UgGQ/]V<YBElp[k(73UKXqqTkm8i6[;OJL8%l"PCItY+`.hS<NH67f1g^(`UMhi4+cUogho_U0JSEk#%7]o";[:bocs[UkLWPGfc!:fu*MU/>?6("h&('!M!*]rK[H"H:9Z`L=47kO.P<-m%Vp-oa['?N--\]H1h\RDu_V+8\#VB<Ud\4(g7sM9G0=T:n$b5'SJ^;4Vim<BF*qHF`1$:4mI1ae&I?[%dqD-m,hI),<Is3ag>XIoAEiWg%9?gB',B^S08qj)hV-6@r-EqnW_J-;Ha3tMAbUC\,4R,ePA_7\R7SOk`=,FIoN&lU7.*W@Ld7eN*LOL4u0_3Z('RF'g(EBTPN!kaq)>BU$W)g4[gr;dc9se0oknhA+Ah[8_p'V+09d)J:K9-:f>[93NAikAo@SMHRK]q4ShfCI20]6Z8M_Qm3g:hJO.b40`+-`$:'q!>p9Q2#00sTG@dMMgfL5f8ZAAWS=f8N!Qh<2gdAOun,Nik<K@(<3kYReWZi8Hu;6fJ>R&4au9<0Mc[,Z^3F+JE#@!=<A=7`'"t`./()3o:<tIq<H=;sm`OjMU@D50fT_@J6rk@CqH/rB[\>ZN1cj=^<D4ZMLU=hT$MHp4<j16&6m:gg1:[G`J*?<T\D)D)^,D)umXCBTCS\@dQgm$9%Bg:g=tKhOL71LUsX\(Y,\$6VeFpZBUJAP4a%AVa$3+AcGYcGI<[dn'[Ir/EoeNhGc6]j@^BI<&-#U9,ZSc100fOPniGG1QpA?N!r`ZjgC8#quIHbXWi]ePo;5QrK_?F_6E;3d1h>'(\sZl\&Seka`Qh7eWMY'`EKZ[N'-L<*k,\RZGj[%FMATplD!PEs,RqV&bC9P]L*+7B^lR0^K6?VW,<c#g+F7j8nE^@"?_C-)3<\r*kTN\T"HT?mC_282eV?#"\37n*0k@D-#QYEVAkFqCAnVuX;s.\pMo,$dH'm*(/]n/737+b-]$]'*fZ)8(1L-289c*/$;].hqt/%O]cBcJ/p9Kn*N]WN1Sk.>`3;+KnoGB-m3''1-R#)u+XWd.Sd84#g?esE]eIKYfZRl3?mXr(2/34WiKAiK6"q@C18[Z:A$b^T.;)WPQAem``lE9W_.3.%`lqAsoR!kl[WP7Z7;pFeacj'VBD"UZ7="GcZ71O]'ZQBD.=+WVX#q$tT&h0Mk=#6B9F<S:b,"5Q3N]S*3)<I*b1(nU!EQFR?;q!@-&Y+!)cP(WQn8^/!QT_D`Ug"++LS4/eU03&8]&Cg`_R0nZKnZ\#J-*Q=hV.:R&l@5:&.[Z<hj4Z^*HD='feTr-A8O!+ibp2<jQ-\="<G=E^cm:"1c8g24qHck_V`k`Db_AZc6q>N:#ImEquTcN`XW#dNC-O"PnK4.cCC+/XV1n[-pF/-r3W6HQHU_:F<n;.!T7gD'D39mo(mH%#S$e[injZ@hpGNFDTEF?@M\_ora(fHX3CZFa)q^`IlA5E-MRTA(sq2dJBe8B=bhA]B0$#'[Kl!@dmu2&?T;BO.g@LoI>OY`eJG4^UP>eQGO*IMNr(*,,K2#&p\Q&\d32k@#mii/YQnk8162&9ZQK+]V#(ZC_icZ$.HY,SL#Rt2Ob3A?:RcB>Y3LT1rDr4kPr?\30GHQlV$a8]c`Qh*DA.@5r#(11I''g,X(I:rHOiI8[/s](=On)kU)55>Vbh_6(;HWYTX32b1nuf1;W&dp@,#Ub+X&LT`ZSu8;Jhd;XTD3XS@9R4NUJ)*ZdObX^58apG/pVZ?o#3hj&q?H.c*XjUX<5_`mkn?@(:<p9LO;bGETfr18[`_?CXQ=b15G#;8dYY<G'2F:o2/O38QYZI>464'b]!mG4X_>Hr\*\$XhtL0EJpi^?8L!Dd0e($;.5]igkI1*/<`P::Qc=U+PO0_E:)4-ll:lI+Z$p[05s5!p$?a18"%e*]&Oe'o%hmN8:M58gH%2JlR(%c6SUPlXs(<pVP?q\1t91V8WLX2P>D]&0<!rMEL"SX%F!ACa@b<&0*-Fg,uj];:`Bb:GXK%oO2OB)~>endstream
+endobj
+xref
+0 119
+0000000000 65535 f 
+0000000073 00000 n 
+0000000124 00000 n 
+0000000231 00000 n 
+0000000343 00000 n 
+0000000458 00000 n 
+0000000656 00000 n 
+0000000899 00000 n 
+0000001119 00000 n 
+0000001312 00000 n 
+0000001532 00000 n 
+0000001726 00000 n 
+0000001947 00000 n 
+0000002141 00000 n 
+0000002362 00000 n 
+0000002556 00000 n 
+0000002785 00000 n 
+0000002979 00000 n 
+0000003208 00000 n 
+0000003402 00000 n 
+0000003631 00000 n 
+0000003825 00000 n 
+0000004041 00000 n 
+0000004236 00000 n 
+0000004452 00000 n 
+0000004638 00000 n 
+0000004828 00000 n 
+0000005044 00000 n 
+0000005239 00000 n 
+0000005455 00000 n 
+0000005649 00000 n 
+0000005865 00000 n 
+0000006059 00000 n 
+0000006275 00000 n 
+0000006469 00000 n 
+0000006685 00000 n 
+0000006879 00000 n 
+0000007310 00000 n 
+0000007533 00000 n 
+0000007727 00000 n 
+0000007950 00000 n 
+0000008144 00000 n 
+0000008367 00000 n 
+0000008560 00000 n 
+0000008783 00000 n 
+0000008976 00000 n 
+0000009199 00000 n 
+0000009393 00000 n 
+0000009616 00000 n 
+0000009810 00000 n 
+0000010033 00000 n 
+0000010227 00000 n 
+0000010450 00000 n 
+0000010644 00000 n 
+0000010871 00000 n 
+0000011065 00000 n 
+0000011292 00000 n 
+0000011486 00000 n 
+0000011713 00000 n 
+0000011907 00000 n 
+0000012134 00000 n 
+0000012328 00000 n 
+0000012555 00000 n 
+0000012749 00000 n 
+0000012976 00000 n 
+0000013170 00000 n 
+0000013386 00000 n 
+0000013580 00000 n 
+0000013796 00000 n 
+0000013990 00000 n 
+0000014206 00000 n 
+0000014400 00000 n 
+0000014614 00000 n 
+0000014806 00000 n 
+0000015020 00000 n 
+0000015212 00000 n 
+0000015697 00000 n 
+0000015917 00000 n 
+0000016111 00000 n 
+0000016331 00000 n 
+0000016525 00000 n 
+0000016745 00000 n 
+0000016939 00000 n 
+0000017159 00000 n 
+0000017353 00000 n 
+0000017573 00000 n 
+0000017767 00000 n 
+0000017987 00000 n 
+0000018181 00000 n 
+0000018406 00000 n 
+0000018601 00000 n 
+0000018826 00000 n 
+0000019021 00000 n 
+0000019246 00000 n 
+0000019440 00000 n 
+0000019665 00000 n 
+0000019859 00000 n 
+0000020084 00000 n 
+0000020278 00000 n 
+0000020503 00000 n 
+0000020697 00000 n 
+0000020923 00000 n 
+0000021118 00000 n 
+0000021344 00000 n 
+0000021539 00000 n 
+0000021761 00000 n 
+0000021956 00000 n 
+0000022146 00000 n 
+0000022340 00000 n 
+0000022539 00000 n 
+0000022722 00000 n 
+0000022924 00000 n 
+0000023104 00000 n 
+0000023588 00000 n 
+0000023660 00000 n 
+0000023970 00000 n 
+0000024047 00000 n 
+0000026301 00000 n 
+0000028455 00000 n 
+trailer
+<<
+/ID 
+[<fd9733fa6a4f21109507a6860dc30aaf><fd9733fa6a4f21109507a6860dc30aaf>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
+/Info 114 0 R
+/Root 113 0 R
+/Size 119
+>>
+startxref
+30692
+%%EOF

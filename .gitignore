@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets, Credentials & Mission-Sensitive Exports
+.env
+*.pem
+*.key
+*.kml
+*.kmz
+*.gpx
+*.csv
+field_logs/
+mission_exports/
